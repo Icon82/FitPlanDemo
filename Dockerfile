@@ -17,7 +17,7 @@ COPY --from=web /src/FitPlan.Api/wwwroot src/FitPlan.Api/wwwroot
 RUN dotnet publish src/FitPlan.Api/FitPlan.Api.csproj -c Release -o /app --no-restore
 
 # --- Runtime ---
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 WORKDIR /app
 # Sulle piattaforme PaaS il container è sempre dietro il loro proxy HTTPS: l'IP reale arriva in X-Forwarded-For.
 ENV ASPNETCORE_URLS=http://+:8080 \
