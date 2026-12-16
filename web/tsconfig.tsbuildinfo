@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/labels.ts","./src/main.tsx","./src/types.ts","./src/components/Charts.tsx","./src/components/ui.tsx","./src/pages/Client.tsx","./src/pages/Dashboard.tsx","./src/pages/Library.tsx","./src/pages/Login.tsx","./src/pages/Nutrition.tsx","./src/pages/Progress.tsx","./src/pages/Training.tsx"],"version":"6.0.3"}

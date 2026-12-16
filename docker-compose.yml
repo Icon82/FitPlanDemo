@@ -1,0 +1,14 @@
+services:
+  fitplan:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # Cambiare con una chiave casuale di almeno 32 caratteri.
+      Jwt__Key: "cambiami-con-una-chiave-lunga-e-casuale-0123456789"
+      # In locale non c'è un proxy davanti: non fidarsi di X-Forwarded-For.
+      Proxy__TrustForwardedHeaders: "false"
+    volumes:
+      - fitplan-data:/app/data
+volumes:
+  fitplan-data:

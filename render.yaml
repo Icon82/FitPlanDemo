@@ -1,0 +1,13 @@
+# Blueprint Render: New > Blueprint, poi scegliere questo repository.
+services:
+  - type: web
+    name: fitplan-demo
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: Jwt__Key
+        generateValue: true   # chiave casuale generata da Render, mai nel repository
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production

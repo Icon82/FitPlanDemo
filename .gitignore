@@ -1,0 +1,12 @@
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+.vs/
+.vscode/
+.idea/
+*.user
+TestResults/
+node_modules/
+src/FitPlan.Api/wwwroot/

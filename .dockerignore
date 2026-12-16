@@ -1,0 +1,9 @@
+**/bin
+**/obj
+**/*.db*
+**/node_modules
+src/FitPlan.Api/wwwroot
+tests/
+.git
+.github
+docs/
