@@ -13,8 +13,8 @@ i progressi in grafico.
 
 ## Prova la demo
 
-La demo è pensata per essere pubblicata su Render (piano gratuito): dopo un periodo senza visite si sospende e la
-prima apertura può richiedere circa un minuto.
+**👉 [Apri la demo online](https://fitplan-demo.onrender.com/)**: ospitata sul piano gratuito di Render, dopo un periodo
+senza visite si sospende e la prima apertura può richiedere circa un minuto.
 
 Nella pagina di accesso basta un clic su uno dei due profili. La password di tutti gli utenti demo è `Demo123!`.
 
