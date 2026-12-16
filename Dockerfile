@@ -8,7 +8,7 @@ COPY web/ ./
 RUN npm run build
 
 # --- Backend (ASP.NET Core) ---
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY src/FitPlan.Api/FitPlan.Api.csproj src/FitPlan.Api/
 RUN dotnet restore src/FitPlan.Api/FitPlan.Api.csproj
